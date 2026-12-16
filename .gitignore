@@ -1,0 +1,51 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+~/folder-agent/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local agent data (SQLite lives in home on Ubuntu, but keep safe)
+data/
+*.db
+*.sqlite3
+
+# Generated reports (optional: remove these two lines if you want reports in git)
+reports/*.md
+!reports/.gitkeep
+
+# Cursor (optional — keep tracked if you want plans/docs in git)
+.cursor/
