@@ -1,0 +1,41 @@
+:root {
+  --ink: #1a1f1c;
+  --ink-soft: #2c342f;
+  --muted: #5f6b64;
+  --moss: #3d6b4f;
+  --moss-deep: #2f523c;
+  --paper: #f3efe6;
+  --paper-2: #e7e1d4;
+  font-family: "Manrope", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 80% 50% at 100% -10%, rgba(196, 120, 74, 0.16), transparent),
+    linear-gradient(160deg, var(--paper) 0%, var(--paper-2) 55%, #dfe8e1 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
