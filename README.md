@@ -37,6 +37,7 @@ Folder-Based_AI-Agent/
 ├── config/settings.py
 ├── workspace/sample_project/
 ├── reports/                 # generated Markdown reports
+├── frontend/                # React (Vite) UI
 ├── .env
 └── requirements.txt
 ```
@@ -165,6 +166,17 @@ curl -s http://127.0.0.1:8000/tasks/TASK_ID/result
 ```
 
 Interactive docs: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+
+## React frontend
+
+```bash
+cd frontend
+cp .env.example .env   # set VITE_API_URL if the API is not on 127.0.0.1:8000
+npm install
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173). Start the API with `--host 0.0.0.0` first. If the UI is on the Mac and the API is in UTM, port-forward 8000 or put the VM IP in `frontend/.env`.
 
 ## Outputs
 

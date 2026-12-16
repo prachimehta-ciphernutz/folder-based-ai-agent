@@ -47,5 +47,11 @@ data/
 reports/*.md
 !reports/.gitkeep
 
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
 # Cursor (optional — keep tracked if you want plans/docs in git)
 .cursor/
